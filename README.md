@@ -1,8 +1,8 @@
 # EXPERIMENT-03-DEVELOPING-COUNTER-LADDER-LOGIC-FOR-PLC
-## NAME:
-## REGISTER NUMBER:
-## DEPARTMENT:
-## YEAR:
+## NAME:SONA S
+## REGISTER NUMBER:212224110049
+## DEPARTMENT:CSE IOT 
+## YEAR:III
 
 ### Aim:
 To understand and implement various counter operations in Programmable Logic Controller (PLC) ladder logic.
@@ -63,11 +63,27 @@ Download the ladder logic program to the PLC if available and run it.
 Test the counters with the physical push buttons and observe the LEDs or other output devices.
 ### Outputs:
 Up Counter (CTU): The output LED or indicator should activate when the preset count (e.g., 10) is reached.
+<img width="1280" height="591" alt="image" src="https://github.com/user-attachments/assets/a327091c-51a2-42fa-aac6-bda8c2c3ac47" />
+
 Down Counter (CTD): The output should activate when the count reaches zero.
+
+<img width="591" height="1280" alt="image" src="https://github.com/user-attachments/assets/eb00ddf6-1b57-4538-977b-f17fa29ca568" />
+
+
+
 Up/Down Counter (CTUD): The output should activate when the count reaches the preset value or zero, depending on the inputs.
 
+<img width="591" height="1280" alt="image" src="https://github.com/user-attachments/assets/c04daba6-f2ed-41c2-8d22-4a71e951ec06" />
+
+
 ### Simulation Screenshots:
-(Add screenshots of the ladder logic and counter operations in the simulation software.)
+
+<img width="1920" height="1200" alt="Screenshot (402)" src="https://github.com/user-attachments/assets/1c7220eb-f2e2-4ba2-bb5f-851c5b6ddfde" />
+
+
+<img width="1920" height="1200" alt="Screenshot (401)" src="https://github.com/user-attachments/assets/7ffbd7aa-3c0c-4c57-affa-6658ac20c805" />
+
+
 
 ### Results:
 The ladder logic programs for Up Counter (CTU), Down Counter (CTD), and Up/Down Counter (CTUD) were successfully implemented and tested. The outputs behaved as expected, indicating correct counting operations. The experiment demonstrated how counters are essential in automation for counting events and managing process sequences.
